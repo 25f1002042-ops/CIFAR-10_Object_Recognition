@@ -28,8 +28,8 @@ Key steps:
 ---
 
 ## Results
-**Test Accuracy:** `80.16%`  
-**Test Loss:** `0.7706`
+**Test Accuracy:** `81.48%`  
+**Test Loss:** `0.6975`
 
 Confusion matrix was generated to analyze class-wise performance.
 
@@ -42,6 +42,7 @@ Confusion matrix was generated to analyze class-wise performance.
 - Matplotlib
 - Scikit-learn
 - Jupyter Notebook
+
 
 
 
