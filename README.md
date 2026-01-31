@@ -16,14 +16,12 @@ Split:
 
 ---
 
-## Model
-A CNN-based classifier trained on normalized CIFAR-10 images.
 
 Key steps:
 - Image normalization (`/255.0`)
 - Train/Validation split during training (`validation_split=0.2`)
 - Model evaluation on test set
-- Confusion matrix visualization for analysis
+
 
 ---
 
@@ -42,6 +40,7 @@ Confusion matrix was generated to analyze class-wise performance.
 - Matplotlib
 - Scikit-learn
 - Jupyter Notebook
+
 
 
 
